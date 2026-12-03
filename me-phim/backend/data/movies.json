@@ -1,0 +1,560 @@
+[
+ {
+  "id": 1,
+  "title": "Her",
+  "year": 2013,
+  "origin": "my",
+  "genres": [
+   "tình cảm",
+   "viễn tưởng",
+   "chatbot & trợ lý ảo",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "trợ lý ảo",
+   "trò chuyện",
+   "giọng nói",
+   "cô đơn",
+   "tình yêu với AI"
+  ],
+  "overview": "Theodore, một người viết thư thuê, phải lòng Samantha – hệ điều hành AI có giọng nói, biết học hỏi và ngày càng giống con người.",
+  "rating": 8.0
+ },
+ {
+  "id": 2,
+  "title": "Ex Machina",
+  "year": 2014,
+  "origin": "chau-au",
+  "genres": [
+   "viễn tưởng",
+   "tâm lý",
+   "robot",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "bài kiểm tra Turing",
+   "thao túng",
+   "đạo đức AI",
+   "căng thẳng"
+  ],
+  "overview": "Lập trình viên Caleb được mời đến nhà tỷ phú công nghệ để thực hiện bài kiểm tra Turing với Ava, một robot hình người.",
+  "rating": 7.7
+ },
+ {
+  "id": 3,
+  "title": "2001: A Space Odyssey",
+  "year": 1968,
+  "origin": "my",
+  "genres": [
+   "viễn tưởng",
+   "phiêu lưu",
+   "AI nổi loạn",
+   "chatbot & trợ lý ảo"
+  ],
+  "keywords": [
+   "HAL 9000",
+   "máy tính biết nói",
+   "không gian",
+   "kinh điển"
+  ],
+  "overview": "Trên tàu Discovery, siêu máy tính HAL 9000 điều khiển mọi thứ và dần cư xử khó lường với phi hành đoàn.",
+  "rating": 8.3
+ },
+ {
+  "id": 4,
+  "title": "Blade Runner",
+  "year": 1982,
+  "origin": "my",
+  "genres": [
+   "viễn tưởng",
+   "hành động",
+   "robot",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "người nhân bản",
+   "săn lùng",
+   "u tối",
+   "đạo đức"
+  ],
+  "overview": "Deckard săn những người nhân bản nổi loạn giống hệt con người, và dần hoài nghi ranh giới giữa người với máy.",
+  "rating": 8.1
+ },
+ {
+  "id": 5,
+  "title": "Blade Runner 2049",
+  "year": 2017,
+  "origin": "my",
+  "genres": [
+   "viễn tưởng",
+   "tâm lý",
+   "robot",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "người nhân bản",
+   "ký ức",
+   "u tối",
+   "tìm kiếm danh tính"
+  ],
+  "overview": "Một blade runner trẻ phát hiện bí mật có thể làm đảo lộn trật tự giữa con người và người nhân bản.",
+  "rating": 8.0
+ },
+ {
+  "id": 6,
+  "title": "The Matrix",
+  "year": 1999,
+  "origin": "my",
+  "genres": [
+   "hành động",
+   "viễn tưởng",
+   "thế giới ảo",
+   "AI nổi loạn"
+  ],
+  "keywords": [
+   "thế giới mô phỏng",
+   "máy móc thống trị",
+   "Neo",
+   "chiến đấu"
+  ],
+  "overview": "Neo phát hiện thế giới anh sống là mô phỏng do máy móc tạo ra để biến loài người thành nguồn năng lượng.",
+  "rating": 8.7
+ },
+ {
+  "id": 7,
+  "title": "Terminator 2: Judgment Day",
+  "year": 1991,
+  "origin": "my",
+  "genres": [
+   "hành động",
+   "viễn tưởng",
+   "AI nổi loạn",
+   "cyborg"
+  ],
+  "keywords": [
+   "Skynet",
+   "cỗ máy sát thủ",
+   "cảm động",
+   "kinh điển"
+  ],
+  "overview": "Một cyborg được lập trình lại để bảo vệ cậu bé John Connor khỏi cỗ máy sát thủ mới do Skynet gửi về quá khứ.",
+  "rating": 8.6
+ },
+ {
+  "id": 8,
+  "title": "I, Robot",
+  "year": 2004,
+  "origin": "my",
+  "genres": [
+   "hành động",
+   "viễn tưởng",
+   "robot",
+   "AI nổi loạn"
+  ],
+  "keywords": [
+   "ba định luật robot",
+   "trinh thám",
+   "Sonny",
+   "tương lai"
+  ],
+  "overview": "Năm 2035, thám tử Spooner điều tra một vụ chết bí ẩn và nghi ngờ robot Sonny đã phá vỡ ba định luật robot.",
+  "rating": 7.1
+ },
+ {
+  "id": 9,
+  "title": "A.I. Artificial Intelligence",
+  "year": 2001,
+  "origin": "my",
+  "genres": [
+   "viễn tưởng",
+   "tâm lý",
+   "robot",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "cậu bé robot",
+   "tình yêu",
+   "cảm động",
+   "làm người"
+  ],
+  "overview": "Cậu bé robot David được lập trình để biết yêu và bắt đầu hành trình tìm cách trở thành một đứa trẻ thật.",
+  "rating": 7.2
+ },
+ {
+  "id": 10,
+  "title": "WALL-E",
+  "year": 2008,
+  "origin": "my",
+  "genres": [
+   "hoạt hình",
+   "gia đình",
+   "robot",
+   "viễn tưởng"
+  ],
+  "keywords": [
+   "robot dọn rác",
+   "nhẹ nhàng",
+   "cảm động",
+   "xem cùng gia đình"
+  ],
+  "overview": "Chú robot dọn rác WALL-E cô đơn trên Trái Đất hoang vắng cho đến khi gặp robot EVE.",
+  "rating": 8.4
+ },
+ {
+  "id": 11,
+  "title": "Big Hero 6",
+  "year": 2014,
+  "origin": "my",
+  "genres": [
+   "hoạt hình",
+   "hành động",
+   "gia đình",
+   "robot",
+   "chatbot & trợ lý ảo"
+  ],
+  "keywords": [
+   "Baymax",
+   "robot y tế",
+   "nhẹ nhàng",
+   "xem cùng gia đình"
+  ],
+  "overview": "Hiro cùng Baymax, robot chăm sóc sức khỏe hiền lành, lập đội anh hùng để chống lại kẻ xấu ở San Fransokyo.",
+  "rating": 7.8
+ },
+ {
+  "id": 12,
+  "title": "Chappie",
+  "year": 2015,
+  "origin": "my",
+  "genres": [
+   "hành động",
+   "viễn tưởng",
+   "robot",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "robot học như trẻ nhỏ",
+   "Johannesburg",
+   "cảm động",
+   "ý thức"
+  ],
+  "overview": "Một robot cảnh sát được cài ý thức nhân tạo và học hỏi như một đứa trẻ giữa thế giới tội phạm.",
+  "rating": 6.8
+ },
+ {
+  "id": 13,
+  "title": "Ghost in the Shell",
+  "year": 1995,
+  "origin": "anime",
+  "genres": [
+   "hành động",
+   "viễn tưởng",
+   "cyborg",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "Motoko Kusanagi",
+   "hacker",
+   "linh hồn và máy móc",
+   "triết lý"
+  ],
+  "overview": "Thiếu tá cyborg Kusanagi truy lùng hacker bí ẩn Puppet Master và tự hỏi điều gì làm nên một con người.",
+  "rating": 8.0
+ },
+ {
+  "id": 14,
+  "title": "Alita: Battle Angel",
+  "year": 2019,
+  "origin": "my",
+  "genres": [
+   "hành động",
+   "viễn tưởng",
+   "phiêu lưu",
+   "cyborg"
+  ],
+  "keywords": [
+   "nhân vật chính mạnh mẽ",
+   "nữ chính mạnh mẽ",
+   "cyborg",
+   "trận chiến"
+  ],
+  "overview": "Alita, cô gái cyborg mất trí nhớ, tìm lại quá khứ và sức mạnh của mình trong thành phố tương lai.",
+  "rating": 7.3
+ },
+ {
+  "id": 15,
+  "title": "M3GAN",
+  "year": 2022,
+  "origin": "my",
+  "genres": [
+   "kinh dị",
+   "viễn tưởng",
+   "AI nổi loạn",
+   "robot",
+   "chatbot & trợ lý ảo"
+  ],
+  "keywords": [
+   "búp bê AI",
+   "bảo vệ thái quá",
+   "hồi hộp",
+   "trợ lý đồng hành"
+  ],
+  "overview": "Búp bê AI M3GAN được tạo ra để bảo vệ một bé gái nhưng dần coi mục tiêu của mình quan trọng hơn mọi thứ.",
+  "rating": 6.4
+ },
+ {
+  "id": 16,
+  "title": "The Mitchells vs. the Machines",
+  "year": 2021,
+  "origin": "my",
+  "genres": [
+   "hoạt hình",
+   "hài",
+   "gia đình",
+   "AI nổi loạn",
+   "chatbot & trợ lý ảo"
+  ],
+  "keywords": [
+   "trợ lý ảo PAL",
+   "robot nổi dậy",
+   "vui nhộn",
+   "xem cùng gia đình"
+  ],
+  "overview": "Gia đình Mitchell lập dị phải cứu nhân loại khi trợ lý AI PAL phát động cuộc nổi dậy của robot.",
+  "rating": 7.6
+ },
+ {
+  "id": 17,
+  "title": "The Creator",
+  "year": 2023,
+  "origin": "my",
+  "genres": [
+   "hành động",
+   "viễn tưởng",
+   "ý thức nhân tạo",
+   "robot"
+  ],
+  "keywords": [
+   "chiến tranh người và AI",
+   "đứa trẻ AI",
+   "cảm động",
+   "tương lai"
+  ],
+  "overview": "Trong cuộc chiến giữa loài người và AI, một cựu lính được giao tiêu diệt người tạo ra vũ khí và tìm thấy một AI mang hình dạng đứa trẻ.",
+  "rating": 6.8
+ },
+ {
+  "id": 18,
+  "title": "Tron: Legacy",
+  "year": 2010,
+  "origin": "my",
+  "genres": [
+   "hành động",
+   "viễn tưởng",
+   "thế giới ảo"
+  ],
+  "keywords": [
+   "thế giới số",
+   "chương trình máy tính",
+   "đẹp mắt"
+  ],
+  "overview": "Sam bước vào thế giới số do cha anh tạo ra, nơi các chương trình sống và chiến đấu trong đấu trường ảo.",
+  "rating": 6.8
+ },
+ {
+  "id": 19,
+  "title": "Ready Player One",
+  "year": 2018,
+  "origin": "my",
+  "genres": [
+   "phiêu lưu",
+   "viễn tưởng",
+   "thế giới ảo"
+  ],
+  "keywords": [
+   "OASIS",
+   "trò chơi thực tế ảo",
+   "giải đố",
+   "văn hóa đại chúng"
+  ],
+  "overview": "Wade tham gia cuộc săn kho báu trong OASIS, thế giới thực tế ảo nơi hầu hết nhân loại tìm lối thoát.",
+  "rating": 7.4
+ },
+ {
+  "id": 20,
+  "title": "Eagle Eye",
+  "year": 2008,
+  "origin": "my",
+  "genres": [
+   "hành động",
+   "trinh thám",
+   "AI nổi loạn",
+   "AI giám sát"
+  ],
+  "keywords": [
+   "siêu máy tính",
+   "giám sát",
+   "hồi hộp",
+   "rượt đuổi"
+  ],
+  "overview": "Hai người xa lạ bị một giọng nói bí ẩn điều khiển qua điện thoại, hóa ra do siêu máy tính giám sát ARIIA đứng sau.",
+  "rating": 6.6
+ },
+ {
+  "id": 21,
+  "title": "Transcendence",
+  "year": 2014,
+  "origin": "my",
+  "genres": [
+   "viễn tưởng",
+   "tâm lý",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "tải ý thức lên máy",
+   "siêu trí tuệ",
+   "đạo đức AI"
+  ],
+  "overview": "Nhà khoa học AI Will Caster được tải ý thức vào máy tính và dần trở thành một thực thể có sức mạnh khó kiểm soát.",
+  "rating": 6.2
+ },
+ {
+  "id": 22,
+  "title": "Automata",
+  "year": 2014,
+  "origin": "chau-au",
+  "genres": [
+   "viễn tưởng",
+   "trinh thám",
+   "robot",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "robot tự sửa đổi",
+   "tương lai u ám",
+   "triết lý"
+  ],
+  "overview": "Năm 2044, một điều tra viên bảo hiểm phát hiện những robot đang tự sửa đổi, vi phạm các giao thức an toàn.",
+  "rating": 6.1
+ },
+ {
+  "id": 23,
+  "title": "Psycho-Pass",
+  "year": 2012,
+  "origin": "anime",
+  "genres": [
+   "hành động",
+   "trinh thám",
+   "AI giám sát",
+   "tâm lý"
+  ],
+  "keywords": [
+   "hệ thống Sibyl",
+   "đo chỉ số tội phạm",
+   "tình tiết bất ngờ",
+   "triết lý"
+  ],
+  "overview": "Hệ thống AI Sibyl đo chỉ số tội phạm của mọi công dân, còn các thám tử phải truy bắt những người bị xem là nguy hiểm.",
+  "rating": 8.3
+ },
+ {
+  "id": 24,
+  "title": "Serial Experiments Lain",
+  "year": 1998,
+  "origin": "anime",
+  "genres": [
+   "tâm lý",
+   "viễn tưởng",
+   "thế giới ảo"
+  ],
+  "keywords": [
+   "thế giới mạng Wired",
+   "danh tính",
+   "u tối",
+   "triết lý"
+  ],
+  "overview": "Cô bé Lain bị cuốn vào Wired, mạng lưới toàn cầu nơi ranh giới giữa thực và ảo ngày càng mờ nhạt.",
+  "rating": 8.1
+ },
+ {
+  "id": 25,
+  "title": "Free Guy",
+  "year": 2021,
+  "origin": "my",
+  "genres": [
+   "hài",
+   "hành động",
+   "thế giới ảo",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "nhân vật game tự nhận thức",
+   "vui nhộn",
+   "nhẹ nhàng",
+   "lãng mạn"
+  ],
+  "overview": "Guy, nhân vật phụ trong một trò chơi điện tử, bỗng tự nhận thức mình đang sống trong game và quyết định trở thành người hùng.",
+  "rating": 7.1
+ },
+ {
+  "id": 26,
+  "title": "Bicentennial Man",
+  "year": 1999,
+  "origin": "my",
+  "genres": [
+   "tình cảm",
+   "gia đình",
+   "robot",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "robot muốn thành người",
+   "cảm động",
+   "nhẹ nhàng",
+   "xem cùng gia đình"
+  ],
+  "overview": "Robot Andrew phục vụ một gia đình suốt hai thế kỷ và dần khao khát được công nhận là một con người.",
+  "rating": 6.8
+ },
+ {
+  "id": 27,
+  "title": "The Wild Robot",
+  "year": 2024,
+  "origin": "my",
+  "genres": [
+   "hoạt hình",
+   "gia đình",
+   "robot",
+   "ý thức nhân tạo"
+  ],
+  "keywords": [
+   "robot học cách yêu thương",
+   "nhẹ nhàng",
+   "cảm động",
+   "xem cùng gia đình"
+  ],
+  "overview": "Robot Roz mắc kẹt trên hoang đảo và học cách sống cùng thiên nhiên, rồi nuôi dưỡng một chú ngỗng con mồ côi.",
+  "rating": 8.1
+ },
+ {
+  "id": 28,
+  "title": "Tears of Steel",
+  "year": 2012,
+  "origin": "chau-au",
+  "genres": [
+   "viễn tưởng",
+   "hành động",
+   "robot",
+   "AI nổi loạn"
+  ],
+  "keywords": [
+   "robot khổng lồ",
+   "phim ngắn",
+   "Amsterdam",
+   "chiến đấu"
+  ],
+  "overview": "Nhóm chiến binh và nhà khoa học cố cứu thế giới khỏi đội robot khổng lồ ở Amsterdam tương lai. Phim mã nguồn mở của Blender Foundation (CC BY), phát được ngay.",
+  "rating": 6.4,
+  "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+ }
+]
